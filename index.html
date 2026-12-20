@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Storefront Studio &mdash; small business websites in New York</title>
+  <meta name="description" content="Storefront Studio builds simple, hand-coded websites for small businesses in New York.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Site header: logo and navigation. The same on all three pages. -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" width="40" height="40" alt="Storefront Studio logo: a shop awning above a shopfront">
+        <span class="brand-name">Storefront Studio</span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero: two columns on desktop, one column on mobile -->
+    <section class="hero wrap grid-two">
+      <div>
+        <h1>Simple websites for small businesses in New York</h1>
+        <p>I am Ashviqha Yesoda Ram, a marketing student in New York. I build small, fast websites for shops, studios and services around the city. No templates and no monthly page-builder fee. You get a site you own, written by hand, that works properly on a phone.</p>
+        <p><a class="button" href="services.html">See what I do</a></p>
+      </div>
+      <div>
+        <img src="images/hero.png"
+             srcset="images/hero.png 1x, images/hero-2x.png 2x"
+             width="800" height="500"
+             alt="Illustration of a browser window holding a simple website layout with a heading, body text and a blue button">
+      </div>
+    </section>
+
+    <!-- Two short service summaries, side by side on desktop -->
+    <section class="wrap">
+      <h2>Two kinds of work</h2>
+      <div class="grid-two">
+        <article class="card">
+          <h3>A new site</h3>
+          <p>Three to five pages covering what you sell, where you are and how to reach you. Most shops need nothing more than that, and anything bigger usually goes unread.</p>
+          <p><a href="services.html#websites">What a new site includes</a></p>
+        </article>
+        <article class="card">
+          <h3>A rebuild</h3>
+          <p>If your site was put together years ago and falls apart on a phone, I keep your words and photos and replace the layout underneath them.</p>
+          <p><a href="services.html#refresh">How a rebuild works</a></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Video plus the JavaScript toggle -->
+    <section class="wrap grid-two">
+      <div>
+        <h2>How a project works</h2>
+        <p>Every job runs the same four steps. The clip on this page is twelve seconds long and has no sound, so nothing is lost if you watch it muted.</p>
+        <p>
+          <button class="button" type="button" id="steps-button" aria-expanded="false" aria-controls="steps-list">Show the four steps</button>
+        </p>
+        <ol class="steps" id="steps-list">
+          <li><strong>We talk.</strong> A short call about your business, your customers and what the site has to do for you.</li>
+          <li><strong>I sketch.</strong> A layout on paper first, so we agree on the structure before any code gets written.</li>
+          <li><strong>I build.</strong> Hand-written HTML and CSS, checked on a phone and on a laptop.</li>
+          <li><strong>You go live.</strong> The site goes on your own domain and the files belong to you.</li>
+        </ol>
+      </div>
+      <div>
+        <video controls width="1280" height="720" poster="video/process-poster.png">
+          <source src="video/process.mp4" type="video/mp4">
+          <p>Your browser cannot play this video. It steps through the four stages of a Storefront Studio project: we talk, I sketch, I build, you go live.</p>
+        </video>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-title">Storefront Studio</p>
+      <p>Websites for small businesses in New York. Built by Ashviqha Yesoda Ram.</p>
+      <p><a href="mailto:hello@storefrontstudio.example">hello@storefrontstudio.example</a> &middot; <a href="tel:+12125550148">(212) 555-0148</a></p>
+      <p class="small">Typeface: Space Grotesk by Florian Karsten, used under the SIL Open Font License. The illustrations and the video on this site were made by me. This is a student project and the contact details are placeholders.</p>
+      <p class="small">&copy; <span id="year">2026</span> Storefront Studio</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

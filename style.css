@@ -1,0 +1,329 @@
+/* ============================================================
+   Storefront Studio
+   Ashviqha Yesoda Ram
+   One external stylesheet, linked from all three pages.
+   Written mobile first: the base rules are the one-column
+   phone layout, and the @media query at the bottom turns the
+   layout into two columns on wider screens.
+   ============================================================ */
+
+
+/* ---- 1. Web font, loaded with @font-face -------------------
+   Space Grotesk by Florian Karsten, SIL Open Font License.
+   The files live in the fonts folder of this project.        */
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("../fonts/space-grotesk-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("../fonts/space-grotesk-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+/* ---- 2. Page basics --------------------------------------- */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #faf8f4;
+  color: #141414;
+  font-family: "Space Grotesk", Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* Centres the content and keeps it off the edge of the screen */
+.wrap {
+  max-width: 1040px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 20px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 3px solid #141414;
+}
+
+
+/* ---- 3. Text: font family and size for headings and paragraphs ---- */
+
+h1 {
+  font-family: "Space Grotesk", Arial, Helvetica, sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 0 0 16px 0;
+}
+
+h2 {
+  font-family: "Space Grotesk", Arial, Helvetica, sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 14px 0;
+}
+
+h3 {
+  font-family: "Space Grotesk", Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0 0 10px 0;
+}
+
+p {
+  font-family: "Space Grotesk", Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  margin: 0 0 16px 0;
+}
+
+ul, ol {
+  font-size: 18px;
+  margin: 0 0 16px 0;
+  padding-left: 22px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+.small {
+  font-size: 15px;
+  color: #5a5a5a;
+}
+
+
+/* ---- 4. Link states --------------------------------------- */
+
+a:link {
+  color: #2b50ff;
+  text-decoration: underline;
+}
+
+a:visited {
+  color: #1b3399;
+}
+
+a:hover {
+  color: #141414;
+  text-decoration: none;
+  background-color: #e8e5dc;
+}
+
+a:active {
+  color: #b3261e;
+}
+
+
+/* ---- 5. Header and navigation, arranged with Flexbox ------- */
+
+.site-header {
+  border-bottom: 3px solid #141414;
+  padding: 16px 0;
+  margin-bottom: 36px;
+}
+
+.header-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #141414;
+}
+
+.brand:link,
+.brand:visited {
+  color: #141414;
+  text-decoration: none;
+}
+
+.brand:hover {
+  background-color: transparent;
+  color: #2b50ff;
+}
+
+.brand-name {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 18px;
+}
+
+.nav-list li {
+  margin-bottom: 0;
+}
+
+/* Marks the page you are currently on */
+.nav-list a[aria-current="page"] {
+  color: #141414;
+  text-decoration: none;
+  border-bottom: 3px solid #2b50ff;
+}
+
+
+/* ---- 6. Page structure, arranged with CSS Grid -------------
+   One column by default, which is the phone layout.          */
+
+.grid-two {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+
+section {
+  margin-bottom: 60px;
+}
+
+/* A paragraph that comes after a two-column block needs a gap above it */
+.grid-two + p {
+  margin-top: 24px;
+}
+
+.hero {
+  margin-bottom: 56px;
+}
+
+
+/* ---- 7. Small pieces --------------------------------------- */
+
+.card {
+  background-color: #ffffff;
+  border: 2px solid #141414;
+  padding: 20px;
+}
+
+.button {
+  display: inline-block;
+  background-color: #2b50ff;
+  color: #ffffff;
+  padding: 12px 22px;
+  font-weight: 700;
+  font-size: 18px;
+  font-family: "Space Grotesk", Arial, Helvetica, sans-serif;
+  border: 2px solid #2b50ff;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:link,
+.button:visited {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.button:hover {
+  background-color: #141414;
+  border-color: #141414;
+  color: #ffffff;
+}
+
+.button:active {
+  background-color: #b3261e;
+  border-color: #b3261e;
+}
+
+.toc {
+  border-left: 4px solid #2b50ff;
+  padding-left: 16px;
+  margin-top: 24px;
+}
+
+.toc-title {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.toc ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+}
+
+.footer-title {
+  font-weight: 700;
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.site-footer {
+  border-top: 3px solid #141414;
+  padding: 28px 0 40px 0;
+  margin-top: 20px;
+}
+
+
+/* ---- 8. The list the JavaScript button opens and closes ---- */
+
+.steps {
+  display: none;
+  background-color: #ffffff;
+  border: 2px solid #141414;
+  padding: 20px 20px 20px 40px;
+}
+
+.steps.is-open {
+  display: block;
+}
+
+
+/* ---- 9. Breakpoint: 700px and wider gets two columns ------- */
+
+@media (min-width: 700px) {
+
+  h1 {
+    font-size: 52px;
+  }
+
+  h2 {
+    font-size: 32px;
+  }
+
+  /* The header sits on one line instead of stacking */
+  .header-inner {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  /* Every two-column block opens up from one column to two */
+  .grid-two {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+}
